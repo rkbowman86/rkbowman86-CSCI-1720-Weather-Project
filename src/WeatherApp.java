@@ -35,6 +35,7 @@ public class WeatherApp {
             double maxTemp = weather[0];
             double minTemp = weather[1];
             double precipitationChance = weather[2];
+            // Creates average temperature variable, which the program uses to determine the recommended clothing for the day.El
             double averageTemp = (maxTemp + minTemp) / 2;
 
             // Generate recommendations
