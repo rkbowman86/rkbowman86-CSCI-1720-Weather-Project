@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "WeatherApp",
+            "request": "launch",
+            "mainClass": "WeatherApp",
+            "projectName": "Weather Project_46a713dd"
+        },
+        {
+            "type": "java",
+            "name": "ArtDataDisplay",
+            "request": "launch",
+            "mainClass": "ArtDataDisplay",
+            "projectName": "ArtDataFetcher_eaefd06a"
+        },
+        {
+            "type": "java",
+            "name": "ArtTitlePuzzle",
+            "request": "launch",
+            "mainClass": "ArtTitlePuzzle",
+            "projectName": "ArtDataFetcher_eaefd06a"
+        },
+        {
+            "type": "java",
+            "name": "ArtDataFetcher4",
+            "request": "launch",
+            "mainClass": "ArtDataFetcher4",
+            "projectName": "ArtDataFetcher_eaefd06a"
+        },
+        {
+            "type": "java",
+            "name": "ArtDataFetcher2",
+            "request": "launch",
+            "mainClass": "ArtDataFetcher2",
+            "projectName": "ArtDataFetcher_eaefd06a"
+        },
+        {
+            "type": "java",
+            "name": "WeatherDemo",
+            "request": "launch",
+            "mainClass": "WeatherDemo",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
